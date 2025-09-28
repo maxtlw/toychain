@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "kty": "OKP",
+  "crv": "Ed25519",
+  "privateKey": "c1737c61409d316e2549e9f63eddac5c9dc4a5943628559efb33ee1f51e19c5c",
+  "publicKey": "64acf2980aa791044d88ee62b2896f1809c3ce96f0ff4d4c226760349d60a0bc",
+  "kid": "toy:b2d2e084",
+  "createdAt": "2025-09-28T09:19:38.205Z"
+}

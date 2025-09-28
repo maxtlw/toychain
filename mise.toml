@@ -1,0 +1,19 @@
+[tools]
+pnpm = "latest"
+node = "latest"
+
+[tasks.install]
+description = "Installs all the dependencies"
+run = "pnpm install"
+
+[tasks.dev]
+description = "Run TS+node.js app in dev mode"
+run = "pnpm dev"
+
+[tasks.lint]
+description = "Type-check, lint (auto-fix), and ensure clean"
+run = [
+  "pnpm typecheck",
+  "pnpm lint:fix",
+  "pnpm lint --max-warnings=0"
+]
